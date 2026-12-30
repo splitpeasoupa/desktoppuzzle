@@ -11,3 +11,13 @@ body {
     text-decoration: none;
 }
 
+.page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.footer {
+    background-color: blue;
+    padding: 500px;
+}
